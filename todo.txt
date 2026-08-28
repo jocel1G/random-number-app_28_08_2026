@@ -1,0 +1,3 @@
+* Afficher un champ texte min et max pour le random number
+* Ajouter de meilleurs styles
+* Faire ceci et cela.
